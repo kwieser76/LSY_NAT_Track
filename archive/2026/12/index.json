@@ -20,5 +20,19 @@
     "lastUpdated": "302101"
    }
   ]
+ },
+ {
+  "file": "01-0856.json",
+  "capturedAt": "2026-12-01T08:56:33.404Z",
+  "sets": [
+   {
+    "icao": "EGGX",
+    "notam": "EGGX1201/26",
+    "from": "2026-12-01T11:30:00Z",
+    "to": "2026-12-01T19:00:00Z",
+    "parts": 2,
+    "lastUpdated": "302101"
+   }
+  ]
  }
 ]
