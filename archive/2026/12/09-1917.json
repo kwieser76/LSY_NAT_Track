@@ -1,0 +1,58 @@
+{
+ "capturedAt": "2026-12-09T19:17:41.290Z",
+ "source": "https://nms.aim.faa.gov/datanat/nat.json",
+ "signature": "CZQX1210/26|1|091350;CZQX1210/26|2|091350;CZQX1210/26|3|091351",
+ "parts": [
+  {
+   "accountability_id": "CZQXZQZX",
+   "origin_id": "CZQXZQZX",
+   "notam_number_formatted": "CZQX1210/26",
+   "icao_id": "CZQX",
+   "location_code": "CZQX",
+   "last_updated": "091350",
+   "condition_message": "NAT-1/3 TRACKS FLS 340/400 INCLUSIVE\r\nDEC 10/0100Z TO DEC 10/0800Z\r\nPART ONE OF THREE PARTS-\r\nV ALLRY 51/50 54/40 56/30 57/20 PIKIL SOVED\r\nEAST LVLS 340 350 360 370 380 390 400\r\nWEST LVLS NIL\r\nEUR RTS EAST NIL\r\nNAR N523B N503B-\r\nW ELSIR 50/50 53/40 55/30 56/20 RESNO NETKI\r\nEAST LVLS 340 350 360 370 380 390 400\r\nWEST LVLS NIL\r\nEUR RTS EAST NIL\r\nNAR N447B N429A-\r\nEND OF PART ONE OF THREE PARTS",
+   "notam_number": "",
+   "start_datetime": "2026-12-10T01:00:00Z",
+   "end_datetime": "2026-12-10T08:00:00Z",
+   "series": "",
+   "classification_code": "INTL",
+   "transaction_type": "NAT_TRACK",
+   "part_no": 1,
+   "entry_datetime": "2026-12-10T01:00:00.000Z"
+  },
+  {
+   "accountability_id": "CZQXZQZX",
+   "origin_id": "CZQXZQZX",
+   "notam_number_formatted": "CZQX1210/26",
+   "icao_id": "CZQX",
+   "location_code": "CZQX",
+   "last_updated": "091350",
+   "condition_message": "NAT-2/3 TRACKS FLS 340/400 INCLUSIVE\r\nDEC 10/0100Z TO DEC 10/0800Z\r\nPART TWO OF THREE PARTS-\r\nX IBERG 4930/50 5230/40 5430/30 5530/20 VENER KOKIB\r\nEAST LVLS 340 350 360 370 380 390 400\r\nWEST LVLS NIL\r\nEUR RTS EAST NIL\r\nNAR N405B N385C-\r\nY JOOPY 49/50 52/40 54/30 55/20 DOGAL BEXET\r\nEAST LVLS 340 350 360 370 380 390 400\r\nWEST LVLS NIL\r\nEUR RTS EAST NIL\r\nNAR N371B N343B-\r\nEND OF PART TWO OF THREE PARTS",
+   "notam_number": "",
+   "start_datetime": "2026-12-10T01:00:00Z",
+   "end_datetime": "2026-12-10T08:00:00Z",
+   "series": "",
+   "classification_code": "INTL",
+   "transaction_type": "NAT_TRACK",
+   "part_no": 2,
+   "entry_datetime": "2026-12-10T01:00:00.000Z"
+  },
+  {
+   "accountability_id": "CZQXZQZX",
+   "origin_id": "CZQXZQZX",
+   "notam_number_formatted": "CZQX1210/26",
+   "icao_id": "CZQX",
+   "location_code": "CZQX",
+   "last_updated": "091351",
+   "condition_message": "NAT-3/3 TRACKS FLS 340/400 INCLUSIVE\r\nDEC 10/0100Z TO DEC 10/0800Z\r\nPART THREE OF THREE PARTS-\r\nZ NICSO 48/50 51/40 53/30 54/20 MALOT GISTI\r\nEAST LVLS 340 350 360 370 380 390 400\r\nWEST LVLS NIL\r\nEUR RTS EAST NIL\r\nNAR N285B N251B-\r\nREMARKS:\r\n1.TMI IS 344.\r\n2.SEND RCL 90-60 MINUTES PRIOR TO OCEANIC ENTRY POINT.\r\nINCLUDE MAX LEVEL IN RCL.\r\n3.PBCS OTS LEVELS 340-400.PBCS TRACKS AS FOLLOWS:\r\nTRACK W\r\nTRACK X\r\nTRACK Y\r\nEND OF PBCS OTS.\r\n4.SLOP SHOULD BE USED IN ALL OCEANIC AIRSPACE. LEFT SLOP IS\r\n PROHIBITED.\r\n5.10 MINUTES AFTER PASSING OEP SQUAWK 2000 UNLESS OTHERWISE\r\n INSTRUCTED\r\n6.ADS-C AND CPDLC ARE MANDATED FOR LEVELS 290-410 IN NAT AIRSPACE\r\n7.DATA LINK EQUIPPED FLIGHTS NOT LOGGED ONTO DOMESTIC AIRSPACE,\r\nPRIOR TO ENTERING THE GANDER OCA,MUST INITIATE A LOGON TO CZQX 10-25\r\nMINS PRIOR TO OCEANIC ENTRY.\r\n8.OPERATORS SHALL FILE NAT DESIGNATORS IN FLIGHT PLANS WHEN FLYING\r\nTHE ENTIRE NAT TRACK.\r\n9.OPERATORS REFER TO HALF DEGREE COORDINATES NOTAM H6982/26\r\n10.OPERATORS REFER TO NOTAM H6671/26 FOR EASTBOUND BOBTU AND TALGO\r\nFLIGHT PLANNING RESTRICTIONS.-\r\nEND OF PART THREE OF THREE PARTS",
+   "notam_number": "",
+   "start_datetime": "2026-12-10T01:00:00Z",
+   "end_datetime": "2026-12-10T08:00:00Z",
+   "series": "",
+   "classification_code": "INTL",
+   "transaction_type": "NAT_TRACK",
+   "part_no": 3,
+   "entry_datetime": "2026-12-10T01:00:00.000Z"
+  }
+ ]
+}
