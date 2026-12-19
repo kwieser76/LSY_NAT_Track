@@ -1036,5 +1036,27 @@
     "lastUpdated": "182111"
    }
   ]
+ },
+ {
+  "file": "19-1705.json",
+  "capturedAt": "2026-12-19T17:05:36.526Z",
+  "sets": [
+   {
+    "icao": "EGGX",
+    "notam": "EGGX1219/26",
+    "from": "2026-12-19T11:30:00Z",
+    "to": "2026-12-19T19:00:00Z",
+    "parts": 3,
+    "lastUpdated": "182111"
+   },
+   {
+    "icao": "CZQX",
+    "notam": "CZQX1220/26",
+    "from": "2026-12-20T01:00:00Z",
+    "to": "2026-12-20T08:00:00Z",
+    "parts": 3,
+    "lastUpdated": "191403"
+   }
+  ]
  }
 ]
